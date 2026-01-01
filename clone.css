@@ -1,0 +1,201 @@
+.header-style{
+    color: black;
+    height: 100px;
+    font-size: 35px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.header-style img{
+    width: 170px;
+    height: 70px;
+}
+
+.header-style nav {
+    display:flex ;
+    gap: 40px;
+    font-size: 30px;
+}
+
+.header-style nav a{
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+.sub-header{
+    background-color: rgb(14, 65, 175);
+    color: white;
+    height: 100px;
+    font-size: 35px;
+    font-family: monospace;
+    position: sticky;
+    top:0px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.sub-header button{
+    height: 30px;
+    width: 130px;
+    border-radius: 10px;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    background-color: rgb(255, 242, 0);
+}
+
+.sub-header nav {
+    display:flex ;
+    gap: 40px;
+    font-size: 30px;
+}
+
+.sub-header nav a{
+    color: #4a90e2;
+    text-decoration: none;
+}
+
+/* Form container */
+.input-labels {
+    border: 2px solid #91baca;
+    padding: 30px 40px;
+    width: 450px;
+    background-color: #ffffffbf;
+    border-radius: 8px;
+    text-align: left;
+}
+
+/* Labels */
+.input-labels label {
+    color: #444;
+    font-size: 14px;
+}
+
+/* Text inputs, email, date, textarea, select */
+.input-labels input[type="text"],
+.input-labels input[type="email"],
+.input-labels input[type="date"],
+.input-labels input[type="number"],
+.input-labels textarea,
+.input-labels select {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1.8px solid #91baca;
+    border-radius: 5px;
+    box-sizing: border-box;
+    background-color: #f9fcff;
+    color: #333;
+}
+
+/* Radio & checkbox (keep natural size) */
+.input-labels input[type="radio"],
+.input-labels input[type="checkbox"] {
+    width: auto;
+    margin-right: 4px;
+}
+
+/* Focus effect */
+.input-labels input:focus,
+.input-labels select:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+.input-labels button {
+    display: block;
+    margin: 20px auto 0;
+}
+
+body {
+    margin: 0;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Arial,
+        sans-serif;
+    color: #333;
+}
+
+h1, h2, h3 {
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    color: #1f3c88;
+}
+
+.content-image {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.content-image img {
+    width: 100%;
+    max-width: 650px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.content {
+    min-height: 100vh;
+    padding: 60px 80px;
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    box-sizing: border-box;
+}
+
+.content-text {
+    flex: 1;
+}
+
+.content-text h2 {
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+
+.content-text p,
+.content-text li {
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+#about {
+    flex-direction: row-reverse;
+    background-color: #f4f8ff;
+}
+
+#academics {
+    background-color: #ffffff;
+}
+
+#lifeAtSSN {
+    flex-direction: row-reverse;
+    background-color: #f4f8ff;
+}
+
+#research {
+    background-color: #ffffff;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+.footer-style{
+    background-color: #4a90e2;
+    color: white;
+    font-size: 20px;
+    position: fixed;
+    bottom: 0%;
+    width: 100%;
+    height: 30px;
+}
